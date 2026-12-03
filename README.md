@@ -4,7 +4,7 @@ Computer engineering student interested in computer vision and applied machine l
 
 ## Selected projects
 
-### KÖPRÜ-SAR · Search-and-rescue communications (in progress)
+### Search-and-rescue communications · Graduation project (in progress)
 
 My team is developing a graduation project that simulates how search-and-rescue robots handle messages when their connection to a command center drops. In one scripted scenario, prioritizing a person-detection alert delivered it at simulation step 8 instead of step 12 under first-in, first-out scheduling.
 
