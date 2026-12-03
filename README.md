@@ -4,7 +4,9 @@ Computer engineering student interested in computer vision and applied machine l
 
 ## Selected projects
 
-### Search-and-rescue communications · Graduation project (in progress)
+### RescueBridge Lab · Graduation project (in progress)
+
+*RescueBridge Lab: Kesintili Haberleşme Koşullarında Çok Robotlu Arama-Kurtarma için Mesaj Yönetimi ve Dinamik Görev Dağıtımı*
 
 My team is developing a graduation project that simulates how search-and-rescue robots handle messages when their connection to a command center drops. In one scripted scenario, prioritizing a person-detection alert delivered it at simulation step 8 instead of step 12 under first-in, first-out scheduling.
 
