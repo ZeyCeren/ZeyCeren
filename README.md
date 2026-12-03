@@ -4,6 +4,12 @@ Computer engineering student interested in computer vision and applied machine l
 
 ## Selected projects
 
+### KÖPRÜ-SAR · Search-and-rescue communications (in progress)
+
+My team is developing a graduation project that simulates how search-and-rescue robots handle messages when their connection to a command center drops. In one scripted scenario, prioritizing a person-detection alert delivered it at simulation step 8 instead of step 12 under first-in, first-out scheduling.
+
+I'm learning Unity to visualize the simulation. The team's latest changes have not been integrated into Unity yet.
+
 ### CustoMeal · Recipe discovery web app
 
 Contributed to the Node.js backend for a team project that helps users find recipes based on ingredients they have. The 23-second demo shows ingredient search and the Pro Fuel category using sample data.
