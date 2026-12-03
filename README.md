@@ -1,0 +1,17 @@
+# Zeynep Ceren Ekinci
+
+Computer engineering student interested in computer vision and applied machine learning.
+
+## Selected projects
+
+### CustoMeal · Recipe discovery web app
+
+Contributed to the Node.js backend for a team project that helps users find recipes based on ingredients they have. The 23-second demo shows ingredient search and the Pro Fuel category using sample data.
+
+[Watch the demo](https://drive.google.com/file/d/1TzKfiCQRMx_vJ-JetnTPR_zirZaUvEnX/view)
+
+### Four-Floor Elevator Controller · VHDL
+
+Co-developed a four-floor elevator controller using a finite-state machine for a hardware description languages course. The repository includes the VHDL source, a testbench, and a simulation waveform showing how pending floor calls are prioritized.
+
+[Explore the repository and simulation](https://github.com/ZeyCeren/elevatorController)
