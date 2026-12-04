@@ -12,6 +12,12 @@ My team is developing a graduation project that simulates how search-and-rescue 
 
 I'm learning Unity to visualize the simulation. The team's latest changes have not been integrated into Unity yet.
 
+### LabelCheck · Computer vision experiment
+
+An AI-assisted prototype for detecting blur in product-label photos. Compared a learned classifier with a simple sharpness rule on synthetic data, then checked where it failed on phone photos I took.
+
+[Explore the code and results](projects/labelcheck)
+
 ### CustoMeal · Recipe discovery web app
 
 Contributed to the Node.js backend for a team project that helps users find recipes based on ingredients they have. The 23-second demo shows ingredient search and the Pro Fuel category using sample data.
